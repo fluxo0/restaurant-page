@@ -16,8 +16,12 @@ export default function initialPageLoad() {
 
     const hoursContainer = document.createElement("div");
     hoursContainer.setAttribute("class", "content-container");
-    hoursContainer.textContent = "Hours";
     content.appendChild(hoursContainer);
+
+    const hoursTitle = document.createElement("div");
+    hoursTitle.setAttribute("class", "container-title");
+    hoursTitle.textContent = "Hours";
+    hoursContainer.appendChild(hoursTitle);
 
     const hoursMT = document.createElement("p");
     hoursMT.textContent = "Monday - Thursday: 11:00 AM - 10:00 PM";
@@ -33,8 +37,12 @@ export default function initialPageLoad() {
     
     const locationContainer = document.createElement("div");
     locationContainer.setAttribute("class", "content-container");
-    locationContainer.textContent = "Location";
     content.appendChild(locationContainer);
+
+    const locationTitle = document.createElement("div");
+    locationTitle.setAttribute("class", "container-title");
+    locationTitle.textContent = "Location";
+    locationContainer.appendChild(locationTitle);
 
     const locationPar = document.createElement("p");
     locationPar.textContent = `123 Nebula Boulevard, Andromeda District,

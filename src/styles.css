@@ -1,10 +1,265 @@
+@font-face {
+    font-family: 'Cheyenne Sans Novus';
+    src: url('./font/CheyenneSansNovus-Thin.woff2') format('woff2'),
+        url('./font/CheyenneSansNovus-Thin.woff') format('woff');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cheyenne Sans Novus';
+    src: url('./font/CheyenneSansNovus-ThinItalic.woff2') format('woff2'),
+        url('./font/CheyenneSansNovus-ThinItalic.woff') format('woff');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cheyenne Sans Novus';
+    src: url('./font/CheyenneSansNovus-MediumItalic.woff2') format('woff2'),
+        url('./font/CheyenneSansNovus-MediumItalic.woff') format('woff');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cheyenne Sans Novus';
+    src: url('./font/CheyenneSansNovus-Medium.woff2') format('woff2'),
+        url('./font/CheyenneSansNovus-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cheyenne Sans Novus';
+    src: url('./font/CheyenneSansNovus-LightItalic.woff2') format('woff2'),
+        url('./font/CheyenneSansNovus-LightItalic.woff') format('woff');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cheyenne Sans Novus';
+    src: url('./font/CheyenneSansNovus-Light.woff2') format('woff2'),
+        url('./font/CheyenneSansNovus-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cheyenne Sans Novus';
+    src: url('./font/CheyenneSansNovus-Italic.woff2') format('woff2'),
+        url('./font/CheyenneSansNovus-Italic.woff') format('woff');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cheyenne Sans Novus';
+    src: url('./font/CheyenneSansNovus-ExtraLightItalic.woff2') format('woff2'),
+        url('./font/CheyenneSansNovus-ExtraLightItalic.woff') format('woff');
+    font-weight: 200;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cheyenne Sans Novus';
+    src: url('./font/CheyenneSansNovus-ExtraBold.woff2') format('woff2'),
+        url('./font/CheyenneSansNovus-ExtraBold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cheyenne Sans Novus';
+    src: url('./font/CheyenneSansNovus-ExtraBoldItalic.woff2') format('woff2'),
+        url('./font/CheyenneSansNovus-ExtraBoldItalic.woff') format('woff');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cheyenne Sans Novus';
+    src: url('./font/CheyenneSansNovus-ExtraLight.woff2') format('woff2'),
+        url('./font/CheyenneSansNovus-ExtraLight.woff') format('woff');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cheyenne Sans Novus';
+    src: url('./font/CheyenneSansNovus-SemiBoldItalic.woff2') format('woff2'),
+        url('./font/CheyenneSansNovus-SemiBoldItalic.woff') format('woff');
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cheyenne Sans Novus';
+    src: url('./font/CheyenneSansNovus-BoldItalic.woff2') format('woff2'),
+        url('./font/CheyenneSansNovus-BoldItalic.woff') format('woff');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cheyenne Sans Novus';
+    src: url('./font/CheyenneSansNovus-Black.woff2') format('woff2'),
+        url('./font/CheyenneSansNovus-Black.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cheyenne Sans Novus';
+    src: url('./font/CheyenneSansNovus-Bold.woff2') format('woff2'),
+        url('./font/CheyenneSansNovus-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cheyenne Sans Novus';
+    src: url('./font/CheyenneSansNovus-BlackItalic.woff2') format('woff2'),
+        url('./font/CheyenneSansNovus-BlackItalic.woff') format('woff');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cheyenne Sans Novus';
+    src: url('./font/CheyenneSansNovus-Regular.woff2') format('woff2'),
+        url('./font/CheyenneSansNovus-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cheyenne Sans Novus';
+    src: url('./font/CheyenneSansNovus-SemiBold.woff2') format('woff2'),
+        url('./font/CheyenneSansNovus-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+:root {
+    --purple: rgb(255, 184, 223);
+    --yellowish: rgb(254, 237, 204);
+}
+
 body {
-    background-color: gray;
-} 
+    font-family: "Cheyenne Sans Novus";
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: var(--purple);
+    padding-top: 0.5rem;
+    gap: 1rem;
+    border-bottom: 2px solid #000;
+
+    button {
+        background-color: var(--purple);
+        padding: 1rem;
+        font-size: 1rem;
+        border: 2px solid #000;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        border-bottom: 0px;
+    }
+
+    button:hover {
+        background-color: aqua;
+    }
+}
+
+footer {
+    text-align: center;
+    background-color: var(--purple);
+    border-top: 2px solid #000;
+    border-bottom: 2px solid #000;
+    font-size: 0.9rem;
+    padding: 1rem;
+}
+
+.on {
+    background-color: #FFF;
+}
+
+#content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+    margin: 2rem 10vw;
+    background-color: rgb(230, 213, 247);
+    padding: 1rem 0;
+    border-radius: 10px;
+}
+
+.heading-container {
+    font-size: 3rem;
+    font-weight: bold;
+
+    p {
+        font-size: 1rem;
+        font-weight: 400;
+    }
+}
+
+.about-container,
+.content-container {
+    padding: 2rem;
+    margin: 1rem;
+    background-color: var(--yellowish);
+    border-radius: 10px;
+
+}
+
+.container-title {
+    font-size: 1.7rem;
+    margin-bottom: 1.5rem;
+}
+
+.heading-container > .container-title:first-child {
+    text-align: center;
+}
+
+p {
+    margin-bottom: 0.5rem;
+}
+
+.burger > p:first-child,
+.dessert > p:first-child {
+    color: rgb(175, 9, 186);
+    font-size: 1.2rem;
+}
+
+
+
 

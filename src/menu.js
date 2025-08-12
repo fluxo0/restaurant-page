@@ -18,48 +18,58 @@ export default function menu() {
 
     const headingContainer = document.createElement("div");
     headingContainer.setAttribute("class", "heading-container");
-    headingContainer.textContent = "Menu";
     content.appendChild(headingContainer);
+
+    const menuTitle = document.createElement("div");
+    menuTitle.setAttribute("class", "container-title");
+    menuTitle.textContent = "Menu";
+    headingContainer.appendChild(menuTitle);
    
     const burgersContainer = document.createElement("div");
     burgersContainer.setAttribute("class", "content-container");
-    burgersContainer.textContent = "DIMENSIONAL BURGERS (Choose Your Universe)";
     headingContainer.appendChild(burgersContainer);
+
+    const burgerTitle = document.createElement("div");
+    burgerTitle.setAttribute("class", "container-title");
+    burgerTitle.textContent = "DIMENSIONAL BURGERS (Choose Your Universe)";
+    burgersContainer.appendChild(burgerTitle);
 
     for (let i = 0; i < burgersArr.length; i++) {
         for (let j = 0; j < burgersArr[i].length; j++) {
             if (j === 0) {
                 const div = document.createElement("div");
                 div.setAttribute("class", "burger");
-                div.textContent = burgersArr[i][j];
                 burgersContainer.appendChild(div);
-            } else {
-                const burger = document.querySelector(".burger:last-child");
-                const p = document.createElement("p");
-                p.textContent = burgersArr[i][j];
-                burger.appendChild(p);
-            }           
+            }
+            
+            const burger = document.querySelector(".burger:last-child");
+            const p = document.createElement("p");
+            p.textContent = burgersArr[i][j];
+            burger.appendChild(p);                  
         }   
     }
 
     const dessertsContainer = document.createElement("div");
     dessertsContainer.setAttribute("class", "content-container");
-    dessertsContainer.textContent = "DESSERT REALMS";
     headingContainer.appendChild(dessertsContainer);
+
+    const dessertTitle = document.createElement("div");
+    dessertTitle.setAttribute("class", "container-title");
+    dessertTitle.textContent = "DESSERT REALMS";
+    dessertsContainer.appendChild(dessertTitle);
 
     for (let i = 0; i < dessertsArr.length; i++) {
         for (let j = 0; j < dessertsArr[i].length; j++) {
             if (j === 0) {
                 const div = document.createElement("div");
                 div.setAttribute("class", "dessert");
-                div.textContent = dessertsArr[i][j];
                 dessertsContainer.appendChild(div);
-            } else {
-                const dessert = document.querySelector(".dessert:last-child");
-                const p = document.createElement("p");
-                p.textContent = dessertsArr[i][j];
-                dessert.appendChild(p);
-            }           
+            }
+
+            const dessert = document.querySelector(".dessert:last-child");
+            const p = document.createElement("p");
+            p.textContent = dessertsArr[i][j];
+            dessert.appendChild(p);          
         }   
     }
 }

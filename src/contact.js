@@ -8,13 +8,21 @@ export default function contact() {
 
     const headingContainer = document.createElement("div");
     headingContainer.setAttribute("class", "heading-container");
-    headingContainer.textContent = "Contact Us";
     content.appendChild(headingContainer);
+
+    const contactTitle = document.createElement("div");
+    contactTitle.setAttribute("class", "container-title");
+    contactTitle.textContent = "Contact Us";
+    headingContainer.appendChild(contactTitle);
 
     const locationContainer = document.createElement("div");
     locationContainer.setAttribute("class", "content-container");
-    locationContainer.textContent = "Burgerverse Headquarters";
     headingContainer.appendChild(locationContainer);
+
+    const locationTitle = document.createElement("div");
+    locationTitle.setAttribute("class", "container-title");
+    locationTitle.textContent = "Burgerverse Headquarters";
+    locationContainer.appendChild(locationTitle);
 
     for (let i = 0; i < locationArr.length; i++) {
         const location = document.createElement("p");

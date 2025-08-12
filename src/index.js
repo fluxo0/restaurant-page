@@ -12,20 +12,27 @@ let pageState = "Home";
 initialPageLoad();
 
 homeBtn.addEventListener("click", function () {
-    btnEvent(pageState, this.textContent);
+    btnEvent(pageState, this.textContent, this);
 });
 
 menuBtn.addEventListener("click", function () {
-    btnEvent(pageState, this.textContent);
+    btnEvent(pageState, this.textContent, this);
 });
 
 contactBtn.addEventListener("click", function () {
-    btnEvent(pageState, this.textContent);
+    btnEvent(pageState, this.textContent, this);
 });
 
-function btnEvent(x, y) {
+function btnEvent(x, y, z) {
     if (x === y) return;
     pageState = y;
+
+    homeBtn.setAttribute("class", "");
+    menuBtn.setAttribute("class", "");
+    contactBtn.setAttribute("class", "");
+
+    z.setAttribute("class", "on");
+
     const contentNodes = document.querySelectorAll("#content > *");
 
     contentNodes.forEach(e => {
